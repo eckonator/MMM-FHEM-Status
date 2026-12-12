@@ -4,19 +4,32 @@
   justify-content: space-around;
 }
 
+/* side regions: two aligned columns (label | value), like a table */
 .region.left .MMM-FHEM-Status .flex-container,
 .region.center .MMM-FHEM-Status .flex-container,
 .region.right .MMM-FHEM-Status .flex-container {
-  flex-direction: column;
-  align-items: flex-end;
-  max-width: 300px;
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: end;
+  align-items: baseline;
+  column-gap: 14px;
+}
+
+.region.left .MMM-FHEM-Status .flex-container {
+  justify-content: start;
+}
+
+.region.left .MMM-FHEM-Status .flex-container .flex-item,
+.region.center .MMM-FHEM-Status .flex-container .flex-item,
+.region.right .MMM-FHEM-Status .flex-container .flex-item {
+  display: contents;
 }
 
 .region.left .MMM-FHEM-Status .flex-container .flex-item > div,
 .region.center .MMM-FHEM-Status .flex-container .flex-item > div,
 .region.right .MMM-FHEM-Status .flex-container .flex-item > div {
-  display: inline-block;
   min-width: 70px;
+  white-space: nowrap;
 }
 
 .MMM-FHEM-Status .flex-item .title {
@@ -52,12 +65,13 @@
 }
 
 .MMM-FHEM-Status .value i.outdated-icon {
-  margin: 0 0 0 6px;
+  margin-right: 6px;
   font-size: 0.5em;
   vertical-align: super;
 }
 
 .MMM-FHEM-Status .status {
+  grid-column: 1 / -1;
   width: 100%;
   text-align: right;
 }

@@ -132,6 +132,11 @@ Module.register("MMM-FHEM-Status", {
 		}
 		value.title = row.time ? `${row.value} (${row.time})` : "";
 
+		// in front of the value, so the values stay aligned
+		if (row.outdated) {
+			value.appendChild(this.iconElement("fas fa-clock outdated-icon"));
+		}
+
 		if (row.icon) {
 			value.appendChild(this.iconElement(`dimmed ${row.icon}`));
 		}
@@ -153,10 +158,6 @@ Module.register("MMM-FHEM-Status", {
 				suffix.innerHTML = row.suffix;
 				value.appendChild(suffix);
 			}
-		}
-
-		if (row.outdated) {
-			value.appendChild(this.iconElement("fas fa-clock outdated-icon"));
 		}
 
 		item.appendChild(value);

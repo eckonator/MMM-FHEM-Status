@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-12)
+
+- Side regions: label and value in aligned columns (table layout), space between label and icon
+- Outdated marker in front of the value so values stay aligned
+
 ## 1.0.0 (2026-12-12)
 
 First version, rewritten from MMM-FHEM by Benjamin Roesner (and its local copy MMM-FHEM-2).

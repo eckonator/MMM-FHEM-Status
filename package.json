@@ -1,6 +1,6 @@
 {
   "name": "mmm-fhem-status",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MagicMirror² module showing FHEM readings such as temperatures and window/door contacts.",
   "main": "MMM-FHEM-Status.js",
   "scripts": {

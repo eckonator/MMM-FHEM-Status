@@ -1,0 +1,31 @@
+{
+  "name": "mmm-fhem-status",
+  "version": "1.0.0",
+  "description": "MagicMirror² module showing FHEM readings such as temperatures and window/door contacts.",
+  "main": "MMM-FHEM-Status.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eckonator/MMM-FHEM-Status.git"
+  },
+  "keywords": [
+    "MagicMirror",
+    "FHEM",
+    "Smart Home",
+    "home automation"
+  ],
+  "author": "M. Eckert",
+  "contributors": [
+    "Benjamin Roesner (original MMM-FHEM)"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/eckonator/MMM-FHEM-Status/issues"
+  },
+  "homepage": "https://github.com/eckonator/MMM-FHEM-Status#readme"
+}

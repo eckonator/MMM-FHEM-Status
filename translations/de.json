@@ -1,0 +1,5 @@
+{
+  "LOADING": "Lade FHEM-Daten …",
+  "NOT_REACHABLE": "FHEM nicht erreichbar",
+  "NOT_REACHABLE_SINCE": "FHEM nicht erreichbar seit {time}"
+}

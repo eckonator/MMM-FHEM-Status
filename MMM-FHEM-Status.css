@@ -1,0 +1,63 @@
+.MMM-FHEM-Status .flex-container {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-around;
+}
+
+.region.left .MMM-FHEM-Status .flex-container,
+.region.center .MMM-FHEM-Status .flex-container,
+.region.right .MMM-FHEM-Status .flex-container {
+  flex-direction: column;
+  align-items: flex-end;
+  max-width: 300px;
+}
+
+.region.left .MMM-FHEM-Status .flex-container .flex-item > div,
+.region.center .MMM-FHEM-Status .flex-container .flex-item > div,
+.region.right .MMM-FHEM-Status .flex-container .flex-item > div {
+  display: inline-block;
+  min-width: 70px;
+}
+
+.MMM-FHEM-Status .flex-item .title {
+  border-bottom: 1px solid #666;
+}
+
+.region.left .MMM-FHEM-Status .flex-item .title,
+.region.center .MMM-FHEM-Status .flex-item .title,
+.region.right .MMM-FHEM-Status .flex-item .title {
+  border-bottom: none;
+}
+
+.MMM-FHEM-Status .flex-item .value {
+  display: inline-block;
+  margin: 10px 5px;
+}
+
+.region.left .MMM-FHEM-Status .flex-item .value,
+.region.center .MMM-FHEM-Status .flex-item .value,
+.region.right .MMM-FHEM-Status .flex-item .value {
+  margin: 0;
+  font-size: 1em;
+}
+
+.MMM-FHEM-Status .value i {
+  margin-right: 8px;
+  font-size: 0.75em;
+}
+
+/* reading older than maxAge */
+.MMM-FHEM-Status .value.outdated {
+  opacity: 0.45;
+}
+
+.MMM-FHEM-Status .value i.outdated-icon {
+  margin: 0 0 0 6px;
+  font-size: 0.5em;
+  vertical-align: super;
+}
+
+.MMM-FHEM-Status .status {
+  width: 100%;
+  text-align: right;
+}
